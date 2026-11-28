@@ -6,10 +6,10 @@
 Here are some ideas to get you started:
 -->
 
-- 🔭 I’m currently working on HTML, CSS, PHP, JS, SQL, and Android platform tools (including Custom ROMs).
-- 🌱 I’m currently improving web technologies and ADB (e.g. Custom ROM, recovery).
+- 🛠️ I’m currently working on HTML, CSS, PHP, JS, SQL, and Android platform tools (including Custom ROMs).
+- 💡 I’m currently improving web technologies and ADB (e.g. Custom ROM, recovery).
 - 🤔 I want to learn Python, Java, and C++.
 
 ### 📱 Connect with me
-<a href="https://instagram.com/mesahincode" target="_blank">**Instagram**</a>
+- 🔗 [**Instagram (@mesahincode)**](https://instagram.com/mesahincode)
 - 📌 location: **Türkiye**
