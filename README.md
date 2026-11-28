@@ -12,4 +12,4 @@ Here are some ideas to get you started:
 
 ### 📱 Connect with me
 - 🔗 [**Instagram (@mesahincode)**](https://instagram.com/mesahincode)
-- 📌 **location:** Türkiye
+- 📌 **Location:** Türkiye
